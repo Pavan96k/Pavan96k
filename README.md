@@ -1,4 +1,4 @@
-<img width="1920" height="1062" alt="image" src="https://github.com/user-attachments/assets/b8ac0e3e-d89c-49cd-b5e6-ff954a908e98" /><h1 align="center">Hi 👋, I'm Pavan</h1>
+<h1 align="center">Hi 👋, I'm Pavan</h1>
 <h3 align="center">Third Year B.Tech IT Student </h3>
 
 - 🌱 Currently learning Java and Web Development
